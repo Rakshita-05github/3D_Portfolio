@@ -1,0 +1,131 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Gaming Portfolio Custom Styles */
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide Scrollbar but keep functionality */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #0F0F1A;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00F5FF, #FF00FF);
+  border-radius: 10px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #FF00FF, #9D00FF);
+}
+
+/* Radial Gradient Utility */
+.bg-gradient-radial {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+/* Neon Glow Text Effect */
+.neon-glow {
+  text-shadow: 
+    0 0 10px currentColor,
+    0 0 20px currentColor,
+    0 0 30px currentColor,
+    0 0 40px currentColor;
+}
+
+/* Glitch Animation */
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+    text-shadow: 
+      2px 2px 0 #00F5FF,
+      -2px -2px 0 #FF00FF;
+  }
+  20% {
+    transform: translate(-3px, 3px);
+    text-shadow: 
+      3px 3px 0 #00F5FF,
+      -3px -3px 0 #FF00FF;
+  }
+  40% {
+    transform: translate(-3px, -3px);
+    text-shadow: 
+      3px -3px 0 #00F5FF,
+      -3px 3px 0 #FF00FF;
+  }
+  60% {
+    transform: translate(3px, 3px);
+    text-shadow: 
+      -3px -3px 0 #00F5FF,
+      3px 3px 0 #FF00FF;
+  }
+  80% {
+    transform: translate(3px, -3px);
+    text-shadow: 
+      -3px 3px 0 #00F5FF,
+      3px -3px 0 #FF00FF;
+  }
+  100% {
+    transform: translate(0);
+    text-shadow: 
+      2px 2px 0 #00F5FF,
+      -2px -2px 0 #FF00FF;
+  }
+}
+
+.glitch {
+  animation: glitch 0.3s infinite;
+}
+
+/* Scan Lines Effect */
+.scan-lines::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.1),
+    rgba(0, 0, 0, 0.1) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  z-index: 1000;
+}
+
+/* Perspective for 3D effects */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Cursor Glow */
+* {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10" fill="%2300F5FF" opacity="0.3"/><circle cx="16" cy="16" r="4" fill="%2300F5FF"/></svg>'), auto;
+}
+
+a, button {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="%23FF00FF" opacity="0.3"/><circle cx="16" cy="16" r="6" fill="%23FF00FF"/></svg>'), pointer !important;
+}
+
+/* Custom Selection Color */
+::selection {
+  background: rgba(0, 245, 255, 0.3);
+  color: white;
+}
+
+::-moz-selection {
+  background: rgba(0, 245, 255, 0.3);
+  color: white;
+}
